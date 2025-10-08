@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .box{
+        height: 40px;
+        width: 40px;
+        margin: 5px;
+        /* background: red; */
+        border: 1px solid black;
+        border-radius: 50%;
+        float: left;
+    }
+    </style>
+</head>
+<body>
+    <input type="text" id="t1">
+    <button onclick="generate()">Generate</button>
+    <hr>
+    <p id="para"></p>
+
+
+    <script>
+        var mycolors = ["red","green","blue","cyan","yellow","green"];
+        var i=0;
+        function generate(){
+            var a= t1.value;
+            para.innerHTML= "";
+            for(var b=1; b<=a; b++){
+                para.innerHTML += "<div class='box' style= 'background-color: "+mycolors[i]+";'></div>";
+                i++;
+                if(i==mycolors.length){
+                    i= 0;
+                }
+            }
+        }
+    </script>
+</body>
+</html>

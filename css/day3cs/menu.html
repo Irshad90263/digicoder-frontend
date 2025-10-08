@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menu </title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        ul {
+            list-style-type: none;
+        }
+
+        ul li {
+            height: 40px;
+            width: 150px;
+            background: yellow;
+            float: left;
+            text-align: center;
+        }
+
+        ul li a {
+            text-decoration: none;
+            font-size: 18px;
+            line-height: 40px;
+        }
+
+        ul li a:hover {
+            background-color: black;
+            color: white;
+            display: block;
+        }
+
+        ul ul {
+            display: none;
+        }
+
+        ul li:hover>ul {
+            display: block;
+        }
+        ul ul ul{
+            margin-left: 150px;
+            margin-top: -40px;
+        }
+    </style>
+</head>
+
+<body>
+    <ul>
+        <li><a href="">home</a></li>
+        <li><a href="">about</a></li>
+        <li><a href="">gallery</a></li>
+        <li><a href="">service</a></li>
+        <li><a href="">contact</a></li>
+        <li><a href="">register</a>
+            <ul>
+                <li><a href="">user</a></li>
+                <li><a href="">admin</a>
+                    <ul>
+                        <li><a href="">admin1</a></li>
+                        <li><a href="">admin2</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+</body>
+
+</html>

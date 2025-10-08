@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>live text show</title>
+</head>
+<body>
+   <button onclick="demo()">Click Me</button> 
+   <p id="para1"></p>
+
+
+
+   <script>
+    var str= "Digicoders Technologeis is a software developmet company in Lucknow";
+    var i= 0;
+
+    function demo(){
+        para1.innerHTML += str.charAt(i);
+        // para1.innerHTML+= str.length;
+        i++;
+
+        if(i<str.length){
+            setTimeout(demo, 100);
+        }
+        else{
+            // setTimeout(back, 100);
+        }
+    }
+
+    function back(){
+        if(str.length!=0){
+           para1.innerHTML=str.slice(0, -1); 
+           str=str.slice(0, -1);
+           setTimeout(back, 100);
+        }
+        else{
+            str= "Digicoders Technologeis is a software developmet company in Lucknow";
+            i=0;
+            demo();
+        }
+    }
+   </script>
+</body>
+</html>

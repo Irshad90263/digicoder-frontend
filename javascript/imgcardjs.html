@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>image cards</title>
+    <style>
+        body{
+            text-align: center;
+            background-color: black;
+        }
+        img{
+            box-shadow: 0px 0px 30px cyan;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <img id="mainimg" src="naruto1.png" alt="" style="height: 500px; border-radius: 10px;">
+    <hr>
+    <img src="sasuke.jpg" alt="" style="height: 60px; border-radius: 10px;" onclick="zoom(this)">
+    <img src="naruto2.jpg" alt="" style="height: 60px; border-radius: 10px;" onclick="zoom(this)">
+    <img src="kakashi.jpg" alt="" style="height: 60px; border-radius: 10px;" onclick="zoom(this)">
+
+    <script>
+        function zoom(img){
+            var a= mainimg.src;
+            mainimg.src= img.src;
+            img.src= a;
+        }
+    </script>
+</body>
+</html>

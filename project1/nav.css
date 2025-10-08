@@ -1,0 +1,336 @@
+
+        /* .col-sm-1{
+            border: 1px solid black;
+        }
+        .col-sm-3{
+            border: 1px solid black;
+        }
+        .col-sm-6{
+            border: 1px solid black;
+        } */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+        }
+
+        .nav-top {
+            height: 80px;
+            /* border: 1px solid black; */
+            display: flex;
+            align-items: center;
+            box-shadow: 0 0 10px gray;
+        }
+
+        .dhlogo {
+            height: 80%;
+            width: 80%;
+            border-radius: 50%;
+        }
+
+        .dhlogo-C {
+            display: flex;
+            justify-content: center;
+        }
+
+        .search {
+            height: 90%;
+            width: 90%;
+            /* border: 0.01px solid gray; */
+
+        }
+
+        .search-C {
+            border: 0.01px solid gray;
+            border-radius: 0 20px 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0.5;
+        }
+
+        .search-C:hover {
+            background-color: rgb(226, 222, 222);
+        }
+
+        .inp {
+            width: 100%;
+            height: 100%;
+            opacity: 0.5;
+            font-family: 'sans-serif';
+            border: 0.01px solid gray;
+            border-radius: 20px 0 0 20px;
+            padding-left: 2%;
+        }
+
+        .inp-C {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .sign-C {
+            height: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .log-C {
+            height: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .col-sm-1 button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            width: 95%;
+            border: none;
+            /* font-size: 100%; */
+            border-radius: 20px;
+            background-color: rgb(55, 55, 236);
+            color: white;
+        }
+        .col-sm-2 button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            width: 95%;
+            border: none;
+            /* font-size: 100%; */
+            border-radius: 20px;
+            background-color: rgb(55, 55, 236);
+            color: white;
+        }
+
+        .col-sm-1 button:hover {
+            background-color: rgb(11, 11, 165);
+            /* transition: 1s; */
+        }
+        .col-sm-2 button:hover {
+            background-color: rgb(11, 11, 165);
+            /* transition: 1s; */
+        }
+
+        .circle {
+            border-radius: 50%;
+        }
+
+        /* .center {
+            text-align: center;
+            margin-top: 10px;
+        } */
+
+        .searchbar {
+            float: left;
+            /* border: 1px solid black; */
+        }
+
+        .searchicon {
+            float: left;
+            border: 0.001px solid rgba(0, 0, 0, 0.5);
+            margin-top: 15px;
+            border-radius: 0px 25px 25px 0px;
+            width: 40px;
+            /* opacity: 0.5; */
+        }
+
+        .searchicon:hover {
+            cursor: pointer;
+        }
+
+        .searchicon:hover {
+            background-color: rgb(223, 218, 218);
+        }
+
+        .searchbar input {
+            height: 37px;
+            margin-top: 15px;
+            width: 250px;
+            border: 0.001px solid rgba(0, 0, 0, 0.5);
+            border-right: none;
+            border-radius: 25px 0px 0px 25px;
+            padding-left: 10px;
+            /* opacity: 0.5; */
+            /* font-weight: bold; */
+        }
+
+        input:focus {
+            /* border-color: blue; */
+            border: 2px solid cyan;
+            /*dosnt work cause it will be override by browsers default focus style*/
+        }
+
+        input:focus-visible {
+            /* to remove browsers default focus style*/
+            outline: none;
+        }
+
+        /* button {
+            height: 40px;
+            width: 100px;
+            border-radius: 40px;
+            background-color: blue;
+            color: white;
+            border: none;
+            margin-top: 15px;
+        } */
+
+        .para {
+            height: 100vh;
+            /* border: 1px solid black; */
+            /* overflow-x: auto; */
+            overflow: scroll;
+            background-color: rgb(230, 242, 245);
+            margin-top: 3px;
+            /* z-index: -1; */
+        }
+
+        .para::-webkit-scrollbar {
+            display: none;
+            /* height: 0px;
+            width: 0px; */
+        }
+
+        .aside {
+            height: 100%;
+            width: 80%;
+            /* background-color: yellow; */
+            margin: 0px auto;
+        }
+
+        .menu {
+            margin: 25px 0px 40px 0px;
+        }
+
+        .menuitemC {
+            /* border: 1px solid black; */
+            width: 100%;
+            height: 50px;
+            margin-bottom: 30px;
+        }
+
+        .menuitemC a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .menuimg {
+            float: left;
+            margin-right: 10px;
+            opacity: 0.8;
+        }
+
+        .menuitem {
+            overflow-x: hidden;
+            /* width: 170px; */
+            float: left;
+            font-size: 20px;
+            opacity: 0.5;
+        }
+
+        /* service side */
+
+        .adds {
+            height: 100vh;
+            /* border: 1px solid black; */
+            /* overflow-x: auto; */
+            overflow: scroll;
+            /* background-color: yellow; */
+            margin-top: 3px;
+            padding: 48px 75px;
+            /* border: 1px solid green; */
+        }
+
+        .adds::-webkit-scrollbar {
+            display: none;
+        }
+
+        .adds img {
+            border-radius: 20px;
+        }
+
+        .cards {
+            padding: 30px 0px;
+        }
+
+        h2 {
+            margin: 15px 0px 20px 0px;
+        }
+
+        .aboutp {
+            background: linear-gradient(90deg, rgb(221, 197, 197), rgb(192, 152, 152), rgb(207, 137, 149));
+            border-radius: 20px;
+            padding: 10px;
+            height: 40xp;
+            line-height: 30px;
+            font-size: 17px;
+        }
+
+        .foot {
+            height: 200px;
+
+        }
+
+        .footitem {
+            margin: 48px 0px;
+            /* border: 1px solid blue; */
+        }
+
+        .footitem img {
+            border-radius: 50%;
+        }
+
+        /* .col-sm-9 .col-sm-4 {
+            border: 1px solid black;
+        } */
+
+
+
+        /* media */
+
+
+        .nav-top-small {
+            display: none;
+            height: 80px;
+            /* border: 1px solid black; */
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 10px gray;
+
+        }
+
+        .fa-bars {
+            font-size: 30px;
+            color: rgb(234, 10, 234);
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        @media(min-width:0px) and (max-width:750px) {
+            .nav-top {
+                display: none;
+            }
+            .para{
+                display: none;
+            }
+
+            .nav-top-small {
+                display: flex;
+            }
+        }
+    

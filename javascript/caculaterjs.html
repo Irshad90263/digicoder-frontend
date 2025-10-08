@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculaterjs</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+        table,tr,td{
+            border: 1px solid grey;
+            border-collapse: collapse;
+        }
+
+        table{
+            box-shadow: 0px 0px 10px gray;
+        }
+        button{
+            height: 50px;
+            width: 50px;
+            background-color: white;
+            border: 0px;
+            outline: 0px;
+            box-shadow: 0px 0px 10px gray;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        #btn1{
+            width: 100%;
+            background-color: cyan;
+        }
+
+        button:hover{
+            background-color: cyan;
+            font-size: 30px;
+        }
+
+        input{
+            height: 60px;
+            width: 100%;
+            font-size: 25px;
+            text-align: right;
+            font-weight: bold;
+            border: 0px;
+            outline: 0px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Digicoders Calculater</h1>
+    <center>
+    <table align="center" cellpadding="10px">
+        <tr>
+            <td colspan="4">
+                <input type="text" id="t1" readonly>
+            </td>
+        </tr>
+        <tr>
+            <td><button onclick="allclear()">AC</button></td>
+            <td><button onclick="back()">&larr;</button></td>
+            <td><button onclick="tap('+')">+</button></td>
+            <td><button onclick="tap('-')">-</button></td>
+        </tr>
+        <tr>
+            <td><button onclick="tap('7')">7</button></td>
+            <td><button onclick="tap('8')">8</button></td>
+            <td><button onclick="tap('9')">9</button></td>
+            <td><button onclick="tap('*')">*</button></td>
+        </tr>
+        <tr>
+            <td><button onclick="tap('4')">4</button></td>
+            <td><button onclick="tap('5')">5</button></td>
+            <td><button onclick="tap('6')">6</button></td>
+            <td><button onclick="tap('/')">/</button></td>
+        </tr>
+        <tr>
+            <td><button onclick="tap('1')">1</button></td>
+            <td><button onclick="tap('2')">2</button></td>
+            <td><button onclick="tap('3')">3</button></td>
+            <td><button onclick="tap('%')">%</button></td>
+        </tr>
+        <tr>
+            <td><button onclick="tap('.')">.</button></td>
+            <td><button onclick="tap('0')">0</button></td>
+            <td colspan="2"><button id="btn1" onclick="result()">=</button></td>
+        </tr>
+    </table>
+    </center>
+
+    <script>
+        function tap(x){
+            t1.value+= x;
+            // const msg= new SpeechSynthesisUtterance(x);
+            // window.speechSynthesis.speak(msg);
+        }
+
+        function result(){
+            if(t1.value==""){
+                t1.value="";
+            }
+            else{
+            t1.value= eval(t1.value);
+        }
+        }
+
+        function allclear(){
+            t1.value='';
+        }
+
+        // function back(){
+        //     var str= t1.value.toString();
+        //     var digits=str.length;
+        //     if(digits>=2){
+        //     str= str.slice(0, -1);
+        //     var num= parseInt(str);
+        //     t1.value= num;
+        //     }
+        //     else{
+        //         t1.value= '';
+        //     }
+        // }
+
+        function back(){
+            t1.value=t1.value.slice(0, -1);
+        }
+    </script>
+</body>
+</html>

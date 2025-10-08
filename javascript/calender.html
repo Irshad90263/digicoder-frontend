@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calender with date time </title>
+    <style>
+        body{
+            background-color: black;
+        }
+
+        h3{
+            color: white;
+            font-size: 40px;
+            text-shadow: 0px 0px 20px cyan;
+            text-align: center;
+        }
+        #showmonth {
+            height: 70px;
+            width: 272px;
+            background: black;
+            color: white;
+            font-size: 30px;
+            text-align: center;
+            margin: 10px;
+            border-radius: 20px;
+            box-shadow: 0px 0px 40px cyan;
+            line-height: 70px;
+            text-shadow: 0px 0px 10px cyan;
+        }
+
+        #showdays {
+            height: 70px;
+            width: 272px;
+            background: black;
+            color: white;
+            font-size: 30px;
+            text-align: center;
+            margin: 10px;
+            border-radius: 20px;
+            box-shadow: 0px 0px 20px cyan;
+            line-height: 70px;
+            text-shadow: 0px 0px 10px cyan;
+        }
+
+        #showdate {
+            height: 70px;
+            width: 272px;
+            background: black;
+            color: white;
+            font-size: 30px;
+            text-align: center;
+            margin: 10px;
+            border-radius: 20px;
+            box-shadow: 0px 0px 20px cyan;
+            line-height: 70px;
+            text-shadow: 0px 0px 10px cyan;
+        }
+
+        #showtime {
+            height: 70px;
+            width: 272px;
+            background: black;
+            color: white;
+            font-size: 30px;
+            text-align: center;
+            margin: 10px;
+            border-radius: 20px;
+            box-shadow: 0px 0px 20px cyan;
+            line-height: 70px;
+            text-shadow: 0px 0px 10px cyan;
+        }
+
+        #t1{
+            height: 40px;
+            width: 250px;
+            background-color: white;
+            box-shadow: 0px 0px 20px cyan;
+            border:  none;
+            border-radius: 20px;
+        }
+        #click{
+            height: 46px;
+            width: 150px;
+            background-color: white;
+            box-shadow: 0px 0px 20px cyan;
+            border: none;
+            border-radius: 20px;
+        }
+
+        #click:hover{
+            height: 51px;
+            width: 160px;
+            background-color: rgb(161, 236, 236);
+        }
+    </style>
+</head>
+
+<body><center>
+    <h3>Developed By IRSHAD</h3>
+    <input type="text" id="t1" placeholder="Enter no. of months between 1 to 12">
+    <button onclick="getinfo()" id="click">Get Information</button>
+    <div id="showmonth"></div>
+    <div id="showdays"></div>
+    <div id="showdate"></div>
+    <div id="showtime"></div>
+    </center>
+
+
+
+    <script>
+        let sysdate = new Date();
+        
+
+        function tick() {
+            var dt = new Date();
+            var h = dt.getHours();
+            var m = dt.getMinutes();
+            var s = dt.getSeconds();
+            var x = twodigit(h) + ":" + twodigit(m) + ":" + twodigit(s);
+            showtime.innerHTML = x;
+            setTimeout(tick, 1000);
+        }
+
+        function twodigit(num) {
+            if (num < 10) {
+                return "0" + num;
+            }
+            else {
+                return num;
+            }
+        }
+
+        function getinfo(){
+            switch (t1.value) {
+            case "1":
+                showmonth.innerHTML = "Month: JANUARY";
+                showdays.innerHTML = "DAYS: 31";
+                showdate.innerHTML = "Today is "+sysdate.getDate();
+                showtime.innerHTML = tick();
+                break;
+            case "2":
+                showmonth.innerHTML = "Month: FEBRUARY";
+                showdays.innerHTML = "DAYS: 28";
+                showdate.innerHTML = "Today is "+sysdate.getDate();
+                showtime.innerHTML = tick();
+                break;
+            case "3":
+                showmonth.innerHTML = "Month: MARCH";
+                showdays.innerHTML = "DAYS: 31";
+                showdate.innerHTML = "Today is "+sysdate.getDate();
+                showtime.innerHTML = tick();
+                break;
+            case "4":
+                showmonth.innerHTML = "Month: APRIL";
+                showdays.innerHTML = "DAYS: 30";
+                showdate.innerHTML = "Today is "+sysdate.getDate();
+                showtime.innerHTML = tick();
+                break;
+            case "5":
+                showmonth.innerHTML = "Month: MAY";
+                showdays.innerHTML = "DAYS: 31";
+                showdate.innerHTML = "Today is "+sysdate.getDate();
+                showtime.innerHTML = tick();
+                break;
+            case "6":
+                showmonth.innerHTML = "Month: JUNE";
+                showdays.innerHTML = "DAYS: 30";
+                showdate.innerHTML = "Today is "+sysdate.getDate();
+                showtime.innerHTML = tick();
+                break;
+            case "7":
+                showmonth.innerHTML = "Month: JULY";
+                showdays.innerHTML = "DAYS: 31";
+                showdate.innerHTML = "Today is "+sysdate.getDate();
+                showtime.innerHTML = tick();
+                break;
+            case "8":
+                showmonth.innerHTML = "Month: AUGUST";
+                showdays.innerHTML = "DAYS: 31";
+                showdate.innerHTML = "Today is "+sysdate.getDate();
+                showtime.innerHTML = tick();
+                break;
+            case "9":
+                showmonth.innerHTML = "Month: SEPTEMBER";
+                showdays.innerHTML = "DAYS: 30";
+                showdate.innerHTML = "Today is "+sysdate.getDate();
+                showtime.innerHTML = tick();
+                break;
+            case "10":
+                showmonth.innerHTML = "Month: OCTOBER";
+                showdays.innerHTML = "DAYS: 31";
+                showdate.innerHTML = "Today is "+sysdate.getDate();
+                showtime.innerHTML = tick();
+                break;
+            case "11":
+                showmonth.innerHTML = "Month: NOVEMBER";
+                showdays.innerHTML = "DAYS: 30";
+                showdate.innerHTML = "Today is "+sysdate.getDate();
+                showtime.innerHTML = tick();
+                break;
+            case "12":
+                showmonth.innerHTML = "Month: DECEMBER";
+                showdays.innerHTML = "DAYS: 31";
+                showdate.innerHTML = "Today is "+sysdate.getDate();
+                showtime.innerHTML = tick();
+                break;
+                default:
+                    showmonth.innerHTML="inavalid month no."
+        }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>farenhite to celsius coonverter</title>
+</head>
+<body>
+    <h2>Temprature Converter</h2>
+    <input type="text" id="t1">
+    <button onclick="temp()">Convert F to C</button>
+    <h4 id="c"></h4>
+
+    <script>
+        function temp(){
+           var b=(t1.value-32)*5/9;
+           c.innerHTML=b.toFixed(2);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculater</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        body {
+            background-color: black;
+            
+        }
+
+        #main {
+            background-color: black;
+            text-align: center;
+            height: 200px;
+            width: 300px;
+            margin-top: 200px;
+            color: white;
+            box-shadow: 0px 0px 30px cyan;
+
+        }
+
+        h3{
+            font-size: 30px;
+            text-shadow: 0px 0px 5px cyan;
+        }
+
+        #t1{
+            border-radius: 10px;
+            border: none;
+            font-size: 30px;
+            background-color: cyan;
+           
+        }
+
+        button{
+            font-size: 20px;
+            border: none;
+            border-radius: 5px;
+            background-color: cyan;
+            
+        }
+        #age{
+            font-size: 25px;
+            
+        }
+
+        .distance{
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+    <div id="main">
+        <h3>Enter your DOB</h3> <br>
+        <input class="distance" type="date" id="t1"><br>
+        <button class="distance" onclick="getage()">Get Age</button>
+        <br>
+        <h4 class="distance" id="age"></h4>
+    </div>
+    </center>
+
+    <script>
+        function getage() {
+            var a = new Date();
+            var b = new Date(t1.value);
+            var c = a - b;
+            c = c / (1000 * 60 * 60 * 24 * 365);
+            age.innerHTML = parseInt(c) +" " + "Years old ";
+        }
+    </script>
+</body>
+
+</html>

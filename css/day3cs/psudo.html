@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>psudo selecter</title>
+    <style>
+        p:first-child{
+            color: red;
+        }
+        /* not working in some system */
+        p:last-child{
+            color: cyan;
+        }
+        p:nth-child(6){
+            color: cyan;
+        }
+        p:nth-child(odd){
+            color: blue;
+        }
+        p:nth-child(even){
+            color: purple;
+        }
+    </style>
+</head>
+<body>
+    <p>this is new code</p>
+    <p>this is new code</p>
+    <p>this is new code</p>
+    <p>this is new code</p>
+    <p>this is new code</p>
+    <p>this is new code</p>
+</body>
+</html>

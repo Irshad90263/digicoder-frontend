@@ -1,0 +1,218 @@
+* {
+    padding: 0px;
+}
+
+#border {
+    border: 2px solid black;
+    height: 500px;
+    width: 500px;
+}
+
+#R {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    float: left;
+    background: red;
+    height: 200px;
+    width: 200px;
+}
+
+#Rchild {
+    height: 130px;
+    width: 130px;
+    background-color: white;
+}
+
+#Gchild {
+    height: 130px;
+    width: 130px;
+    background-color: white;
+}
+
+#Bchild {
+    height: 130px;
+    width: 130px;
+    background-color: white;
+}
+
+#Ychild {
+    height: 130px;
+    width: 130px;
+    background-color: white;
+}
+
+.rcoin {
+    height: 40px;
+    width: 40px;
+    background-color: red;
+    border-radius: 50%;
+    float: left;
+    margin: 12px;
+}
+
+.gcoin {
+    height: 40px;
+    width: 40px;
+    background-color: green;
+    border-radius: 50%;
+    float: left;
+    margin: 12px;
+}
+
+.bcoin {
+    height: 40px;
+    width: 40px;
+    background-color: skyblue;
+    border-radius: 50%;
+    float: left;
+    margin: 12px;
+}
+
+.ycoin {
+    height: 40px;
+    width: 40px;
+    background-color: yellow;
+    border-radius: 50%;
+    float: left;
+    margin: 12px;
+}
+
+.Ttop {
+    height: 200px;
+    width: 100px;
+    float: left;
+}
+
+.trstar {
+    height: 32px;
+    width: 33px;
+    text-align: center;
+}
+
+.bystar{
+  height: 32px;
+    width: 33px;
+    text-align: center;  
+}
+
+.mlbstar{
+    height: 32px;
+    width: 33px;
+    text-align: center;
+}
+
+.mrgstar{
+    height: 32px;
+    width: 33px;
+    text-align: center;
+}
+.gcell {
+    background: green;
+}
+
+.tarrow{
+    height: 32px;
+    width: 33px;
+    text-align: center;
+}
+
+.mlarrow{
+    height: 32px;
+    width: 33px;
+    text-align: center;
+}
+
+.mrarrow{
+    height: 32px;
+    width: 33px;
+    text-align: center;
+}
+
+.barrow{
+    height: 32px;
+    width: 33px;
+    text-align: center;
+}
+
+#G {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: green;
+    height: 200px;
+    width: 200px;
+    float: left;
+}
+
+.Tmid {
+    height: 100px;
+    width: 200px;
+    float: left;
+}
+
+.mlstar {
+    height: 32px;
+    width: 33px;
+    text-align: center;
+}
+
+.mrstar {
+    height: 32px;
+    width: 33px;
+    text-align: center;
+}
+
+.bstar {
+    height: 32px;
+    width: 33px;
+    text-align: center;
+}
+
+.rcell {
+    background: red;
+}
+
+#in {
+    height: 0px;
+    width: 0px;
+    border-left: 50px solid red;
+    border-right: 50px solid yellow;
+    border-top: 50px solid green;
+    border-bottom: 50px solid skyblue;
+    float: left;
+}
+
+.ycell {
+    background: yellow;
+}
+
+#Y {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: yellow;
+    height: 200px;
+    width: 200px;
+    float: left;
+}
+
+.Tbottum {
+    height: 200px;
+    width: 100px;
+    float: left;
+}
+
+.bcell {
+    background: skyblue;
+}
+
+#B {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: skyblue;
+    height: 200px;
+    width: 200px;
+    float: left;
+}

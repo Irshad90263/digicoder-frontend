@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animaton2</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        #move {
+            height: 150px;
+            width: 150px;
+            background: yellow;
+            animation-name: mover;
+            animation-duration: 1s;
+            position: absolute;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            /* animation-direction: reverse; */
+            animation-direction: alternate;
+            animation-delay: 2s;
+            /* short hand */
+            animation: mover 1s infinite alternate 3s ;
+        }
+
+        @keyframes mover {
+            0% {
+                background: yellow;
+                top: 0px;
+                left: 0px;
+            }
+
+            20% {
+                background: black;
+                top: 0px;
+                left: 500px;
+            }
+
+            40% {
+                background: green;
+                top: 500px;
+                left: 500px;
+            }
+
+            75% {
+                background: cyan;
+                top: 500px;
+                left: 0px;
+            }
+
+            100% {
+                background: yellow;
+                top: 0px;
+                left: 0px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="move"></div>
+</body>
+
+</html>

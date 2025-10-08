@@ -1,0 +1,41 @@
+#a1{
+    color: rgb(141, 53, 53);
+}
+.a2{
+    color: rgb(126, 8, 116);
+}
+/* group slecter */
+h1,b,u{
+    color: red;
+}
+input[type="text"]{
+background: cyan;
+}
+/* universal selecter */
+/* *{
+    margin: 0px;
+    padding: 0px;
+} */
+#a3{
+    font-weight: bold;
+    font-style: italic;
+    /* text-decoration: overline; */
+    /* text-decoration: line-through; */
+    /* text-decoration: underline; */
+    /* text-decoration: underline overline line-through; */
+    /* for changing line color */
+    text-decoration-color: red;
+    /* text-decoration: none; */
+    /* text-align: center; */
+    text-align: justify;
+    word-spacing: 10px;
+    letter-spacing: 5px;
+    /* text-transform: uppercase; */
+    text-transform: capitalize;
+    color: rgb(2, 49, 94);
+    /* for left space only first line */
+    text-indent: 40px;
+    font-family: cambaria math;
+    text-shadow: 2px 2px 2px red;
+    font-size: 40px;
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>captcha code</title>
+    <style>
+        * {
+            margin: 10px;
+        }
+
+        #div1 {
+            height: 50px;
+            width: 150px;
+            font-size: 30px;
+            background-image: url(captcha.png);
+            margin: 10px;
+            padding: 10px;
+            text-decoration: line-through;
+            line-height: 50px;
+        }
+    </style>
+</head>
+
+<body onload="getcaptcha()">
+    <center>
+        <h1>Captcha code</h1>
+        <div id="div1" oncopy="return false" onselectstart="return false"></div>
+        <button onclick="getcaptcha()">Refresh</button>
+        <br> 
+        Enter Above Captcha <br>
+        <input id="t1" type="text" onpaste="return false"> <br>
+        <button onclick="validatecaptcha()">submit</button>
+    </center>
+
+
+
+    <script>
+        function getrandom(min, max) {
+            var a = Math.random();
+            a = a * (max - min) + min;
+            a = parseInt(a);
+            return a;
+        }
+
+        function getcaptcha() {
+            var sp = "!@#$&?";
+            var cp = "";
+            cp += String.fromCharCode(getrandom(65, 90));
+            cp += String.fromCharCode(getrandom(97, 122));
+            cp += String.fromCharCode(getrandom(65, 90));
+            cp += getrandom(0, 9);
+            cp += getrandom(0, 9);
+            cp += sp.charAt(getrandom(0, sp.length - 1));
+
+            div1.innerHTML = cp;
+        }
+
+        function validatecaptcha(){
+            var c= div1.innerHTML;
+            var b= t1.value;
+            if(b==c){
+                alert("Correct. bahut bada teer nhi  mara tune.");
+            }
+            else if(t1.value==""){
+                alert("captcha fill kr beta");
+            }
+            else{
+                alert("Incorrect captcha. andhe sahi se dekh ke fill kr captcha");
+            }
+        }
+    </script>
+</body>
+
+</html>

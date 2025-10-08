@@ -1,0 +1,68 @@
+data analaysis 
+is the process of analaysis examing cleaing transforming ,and modling data decribing use informing suggest conclusion and sopporting descing making  
+
+
+roadmap of data analaysis
+introduction of data analaysis
+basic excel 
+advance excel 
+excel of data analaysis
+sql for data analaysis
+stastices & probility
+Python bacis
+python for data analaysis
+numpy and data manipulation 
+pantas for data analaysis
+data visualisation
+matpiotilb for data visualization
+powerbi
+power bi essectials ]
+data wrangling & cleainig 
+case studies
+multipal project works
+
+
+puthon libraries for data analaysis
+gain hands on expricence with the most powerful python libraries
+pantas data manipulation and analaysis
+numpy numerical opertaion and matrix handing 
+matplotlib data visualisation
+ 
+
+ importance ofa data analaysis
+ understand performed  analaysis sales figues customer feedback and operional metrices to gauge performed and malce strategic decisions'
+ predict outcomes use historical data to forecast future trends such as sales prodection or market demand    evalute strategice  asssess the effectiveness of marketing campaingns businees strategic and opertaional change
+
+
+  data analaysis process
+  data collection 
+  data cleaning 
+  data exploration
+  data analaysis
+  data visualisation
+  decision making
+
+
+
+
+   1 gathering data from sources [databases,files apls, sensors etc]
+2 removing duplictes errors and missing values 
+3 understanding patterns distributions and  correalation
+4applying stastices mathematical or machine learning techniques
+5 presenting results using charts dashboards and reports 
+6 using insights for strategies and improvements
+
+
+
+  types of data analytics 
+  descriptive analaysis what happened (summary reports dashboards)
+  diagnostic analytics why did it happent (finding causes root analaysis)
+  predicative analaysis what mighy happen (using models forcasting)
+  prescriptive analytics what should we do ( recommendations opimization)
+
+application of data analysis 
+business and marking 
+healthcare 
+fincance 
+education
+
